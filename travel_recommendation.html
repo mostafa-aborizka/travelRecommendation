@@ -22,9 +22,9 @@
   
     <div class="search-container">
       <i class="fa-solid fa-magnifying-glass search-icon"></i>
-      <input type="text" placeholder="Enter a destination or keyword">
-      <button class="search-btn">Search</button>
-      <button class="clear-btn">Clear</button>
+      <input type="text" id="searchInput" placeholder="Enter a destination or keyword">
+      <button class="search-btn" id="searchBtn" onclick="search()" >Search</button>
+      <button class="clear-btn" onclick="clearSearch()">Clear</button>
     </div>
   </div>
   
@@ -45,6 +45,9 @@
         </p>
         <button class="btn">Book Now</button>
       </div>
+      <div id="results" class="results-container"></div>
   </section>
+  
+  <script src='./travel_recommendation.js'></script>
 </body>
 </html>
