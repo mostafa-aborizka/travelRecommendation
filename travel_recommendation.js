@@ -21,7 +21,6 @@ function search() {
   else if (input.includes("temple")) {
     results = travelData.temples;
   }
-
   else {
     travelData.countries.forEach(country => {
       if (country.name.toLowerCase().includes(input)) {
